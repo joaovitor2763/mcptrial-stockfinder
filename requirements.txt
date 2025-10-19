@@ -1,0 +1,16 @@
+# MCP Server dependencies
+mcp>=1.1.2
+
+# Stock data library (no API key required)
+yfinance>=0.2.48
+
+# Required by yfinance
+requests>=2.31.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Data validation
+pydantic>=2.0.0
+
+# HTTP client for async operations
+httpx>=0.25.0
